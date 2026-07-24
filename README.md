@@ -1,8 +1,8 @@
 <img height="290" align="left" alt="Profile Pic" src="https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_400/https://sajidullah.com/wp-content/uploads/2023/08/311.png" />
 
 # Hello World!
-I am Sajid, a Front-End Web Developer & full-time freelancer.
-I am an experienced web developer with 8 years in freelancing, delivering exceptional results for international enterprises and clients. Proficient in front-end technologies, ensuring responsive, user-friendly websites. Skilled in HTML, CSS, JavaScript, Libraries and Frameworks of Javascript, and CMS platforms. Committed to delivering high-quality projects on time, leveraging a deep understanding of client needs and industry trends, and many more.
+I am a Full-Stack Web Developer and freelance professional with 8+ years of experience building modern, scalable web applications for clients worldwide. I specialize in the MERN Stack, React, Next.js, JavaScript, HTML, CSS, and CMS platforms, delivering clean, responsive, and high-performance solutions. Passionate about writing maintainable code and solving complex problems, I focus on creating user-centric applications that exceed client expectations.
+
 
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nekores)
