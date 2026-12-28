@@ -24,7 +24,6 @@ I am a Full-Stack Web Developer and freelance professional with 8+ years of expe
 
 # Want to know more?
 
-[<img alt="resume link" src="https://img.shields.io/badge/My%20CV-Download%20my%20Resume-blue" />](https://sajidullah.com/wp-content/uploads/2023/07/Sajid-Ullah-updated-july-2023.pdf)
 
 <img alt="GitHub followers" src="https://img.shields.io/github/followers/tanaytoshniwal?label=Follow%20Me&style=social" />
 <img alt="GitHub followers" src="https://visitor-badge.laobi.icu/badge?page_id=nekores" />
