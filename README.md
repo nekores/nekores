@@ -22,7 +22,7 @@ I am a Full-Stack Web Developer and freelance professional with 8+ years of expe
 ![Static Badge](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nekores)
 
 
-## Lets connect?
+## Lets connect, and build something?
 
 
 <img alt="GitHub followers" src="https://img.shields.io/github/followers/tanaytoshniwal?label=Follow%20Me&style=social" />
