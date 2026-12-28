@@ -1,7 +1,7 @@
 
 
 # Hello World!
-I am a Full-Stack Web Developer and freelance professional with 8+ years of experience building modern, scalable web applications for clients worldwide. I specialize in the MERN Stack, React, Next.js, JavaScript, HTML, CSS, and CMS platforms, delivering clean, responsive, and high-performance solutions. Passionate about writing maintainable code and solving complex problems, I focus on creating user-centric applications that exceed client expectations.
+I’m passionate about exploring emerging technologies, simplifying complex problems, and building products that make a difference.
 
 
 
