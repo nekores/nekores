@@ -3,7 +3,14 @@
 # Hello World!
 I’m passionate about exploring emerging technologies, simplifying complex problems, and building products that make a difference.
 
+## Streaks:
+![Static Badge](https://github-readme-streak-stats.herokuapp.com/?user=nekores)
 
+## Statistics:
+![Static Badge](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nekores)
+
+
+### Lets connect, and build something?
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nekores)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44.svg?style=for-the-badge&logo=Upwork&logoColor=white)](https://upwork.com/fl/nekores)
@@ -12,17 +19,6 @@ I’m passionate about exploring emerging technologies, simplifying complex prob
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sajidxullah@gmail.com)
 [![Whatsapp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923355559923)
 [![Website](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://sajidullah.com)
-
-
-
-## Streaks:
-![Static Badge](https://github-readme-streak-stats.herokuapp.com/?user=nekores)
-
-## Statistics:
-![Static Badge](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nekores)
-
-
-## Lets connect, and build something?
 
 
 <img alt="GitHub followers" src="https://img.shields.io/github/followers/nekores?label=Follow%20Me&style=social" />
