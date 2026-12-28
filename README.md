@@ -25,5 +25,5 @@ I am a Full-Stack Web Developer and freelance professional with 8+ years of expe
 ## Lets connect, and build something?
 
 
-<img alt="GitHub followers" src="https://img.shields.io/github/followers/tanaytoshniwal?label=Follow%20Me&style=social" />
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/nekores?label=Follow%20Me&style=social" />
 <img alt="GitHub followers" src="https://visitor-badge.laobi.icu/badge?page_id=nekores" />
