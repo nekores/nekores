@@ -1,4 +1,4 @@
-<img height="290" align="left" alt="Profile Pic" src="https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_400/https://sajidullah.com/wp-content/uploads/2023/08/311.png" />
+
 
 # Hello World!
 I am a Full-Stack Web Developer and freelance professional with 8+ years of experience building modern, scalable web applications for clients worldwide. I specialize in the MERN Stack, React, Next.js, JavaScript, HTML, CSS, and CMS platforms, delivering clean, responsive, and high-performance solutions. Passionate about writing maintainable code and solving complex problems, I focus on creating user-centric applications that exceed client expectations.
