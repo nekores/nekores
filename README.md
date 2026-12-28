@@ -15,15 +15,6 @@ I am a Full-Stack Web Developer and freelance professional with 8+ years of expe
 
 
 
-
-## Github Awards:
-
-![Github Trophy](https://github-profile-trophy.vercel.app/?username=nekores)
-
-
-## GitHub Stars:
-![nekores's github stats](https://github-readme-stats.vercel.app/api?username=nekores&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)
-
 ## Streaks:
 ![Static Badge](https://github-readme-streak-stats.herokuapp.com/?user=nekores)
 
