@@ -15,56 +15,6 @@ I am a Full-Stack Web Developer and freelance professional with 8+ years of expe
 
 
 
-## Programming languages & Libraries:
-
-<details>
-    <summary>Hide / Show</summary>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Javascript : ECM 5 - 7</li>
-        <li>Typescript</li>
-        <li>Git & Github</li>
-        <li>React</li>
-        <li>Redux</li>
-        <li>Node.js</li>
-        <li>MERN</li>
-        <li>NPM / YARN</li>
-        <li>Grunt / Gulp</li>
-    </ul>
-</details>
-
-
-## Frameworks:
-
-<details>
-    <summary>Hide / Show</summary>
-    <ul>
-        <li>Material UI</li>
-        <li>Bootstrap</li>
-        <li>TailwindCSS</li>
-        <li>Bulma</li>
-        <li>Antd</li>
-    </ul>
-</details>
-
-
-## More techniclal & soft skills:
-
-<details>
-    <summary>Hide / Show</summary>
-    <ul>
-        <li>Functional UI Implementaion</li>
-        <li>Pixel Perfect</li>
-        <li>API Integration</li>
-        <li>SEO & Mobile Friendly Landing page or website development</li>
-        <li>Standard & Clean Code</li>
-        <li>Good Communication</li>
-        <li>Time Punctual</li>
-        <li>Team Player</li>
-    </ul>
-</details>
-
 
 ## Github Awards:
 
