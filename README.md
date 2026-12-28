@@ -1,12 +1,12 @@
 
 
-# Hello World!
+## Hello World!
 I’m passionate about exploring emerging technologies, simplifying complex problems, and building products that make a difference.
 
-## Streaks:
+### Streaks:
 ![Static Badge](https://github-readme-streak-stats.herokuapp.com/?user=nekores)
 
-## Statistics:
+### Statistics:
 ![Static Badge](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nekores)
 
 
